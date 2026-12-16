@@ -11,3 +11,6 @@
 
 ## Verified Codebase Stack (19 Files)
 `{"HTML": 3, "SQL": 1, "Shell": 6}`
+
+## Parental Context
+- [How the AiMetaverse Came to Life](https://aimetaverse.cloud) (`.aios/parental_context.json`)
