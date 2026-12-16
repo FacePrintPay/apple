@@ -1,0 +1,11 @@
+{
+  "node": "apple",
+  "repo": "FacePrintPay/apple",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/apple_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 19,
+  "ts": "2026-12-16T12:58:17Z"
+}
