@@ -1,0 +1,16 @@
+{
+  "repo": "FacePrintPay/apple",
+  "stack": [
+    ".sh(8)",
+    ".html(5)",
+    ".json(4)",
+    ".md(3)"
+  ],
+  "what_it_does": "Sovereign AI \u2014 apple | Constellation-25",
+  "file_count": 33,
+  "gh_pages_url": "https://faceprintpay.github.io/apple/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/build-apple/README.md"
+  ],
+  "synced_at": "2026-12-21T21:16:29.326806"
+}
